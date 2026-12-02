@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "pyspark-medallion-lakehouse"
+version = "0.1.0"
+description = "Databricks-style medallion lakehouse: Auto Loader-style ingestion, PySpark Bronze/Silver/Gold transforms, Unity Catalog layout, star-schema gold marts — with a local runner on synthetic data"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = []
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+spark = ["pyspark>=3.5"]
+[project.scripts]
+medallion-run = "medallion.cli:main"
+medallion-generate = "medallion.generate_data:main"
+[tool.setuptools]
+package-dir = { "" = "src" }
+[tool.setuptools.packages.find]
+where = ["src"]

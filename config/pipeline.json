@@ -1,0 +1,1 @@
+{"catalog":"lakehouse_demo","dedupe_keys":{"orders":"order_id","products":"product_id","returns":"return_id"},"landing_volume":"landing_files","schemas":{"bronze":"bronze","gold":"gold","silver":"silver"},"tables":{"orders":"orders","products":"products","returns":"returns"}}

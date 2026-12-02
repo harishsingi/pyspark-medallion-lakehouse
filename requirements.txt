@@ -1,0 +1,2 @@
+# The local runner uses only the Python standard library.
+# The Databricks / Spark code paths need: pyspark>=3.5 (see the [spark] extra in pyproject.toml).
